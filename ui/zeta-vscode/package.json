@@ -98,7 +98,7 @@
     "test": "echo 'No tests'"
   },
   "dependencies": {
-    "ws": "^8.15.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/vscode": "^1.85.0",
